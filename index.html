@@ -112,7 +112,8 @@ nav.top a.l{text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.
 <style>
 .marq{background:var(--ink);color:var(--yel);overflow:hidden;padding:22px 0;border-block:2px solid var(--ink)}
 .marq .t{display:flex;width:max-content;animation:mq 28s linear infinite}
-.marq .t span{font:400 clamp(40px,5vw,76px)/1 "Anton",sans-serif;text-transform:uppercase;white-space:nowrap;padding-right:.6em}
+.marq .t span{display:inline-flex;align-items:center;gap:.32em;font:400 clamp(40px,5vw,76px)/1 "Anton",sans-serif;text-transform:uppercase;white-space:nowrap;padding-right:1.1em}
+.marq .ico{width:.82em;height:.82em;flex:none;background:var(--yel);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .marq .t span em{color:var(--pink);text-transform:none}
 @keyframes mq{to{transform:translateX(-50%)}}
 </style>
@@ -270,8 +271,8 @@ const $=function(s){return document.querySelector(s);};
 $("#yr").textContent=new Date().getFullYear();
 
 /* marquee */
-const words=["Laravel","Django","PHP","Python","MySQL","<em>full-stack</em>","Twilio","Tailwind","Bootstrap","AJAX","<em>clean code</em>"];
-const one=words.map(function(w){return "<span>"+w+" ✦</span>";}).join("");
+const tech=[["laravel","Laravel"],["django","Django"],["php","PHP"],["python","Python"],["mysql","MySQL"],["twilio","Twilio"],["tailwindcss","Tailwind"],["bootstrap","Bootstrap"],["javascript","JavaScript"],["sqlite","SQLite"],["git","Git"]];
+const one=tech.map(function(t){return '<span><i class="ico" style="--m:url(https://cdn.jsdelivr.net/npm/simple-icons@13/icons/'+t[0]+'.svg)"></i>'+t[1]+'</span>';}).join("");
 $("#marq").innerHTML=one+one;
 
 /* project mocks */
