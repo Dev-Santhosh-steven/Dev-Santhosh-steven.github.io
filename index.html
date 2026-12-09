@@ -223,13 +223,19 @@ nav.top a.l{text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.
 .contact .row3{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 40px;margin-top:clamp(36px,5vw,64px)}
 .contact p{margin:0;max-width:26em;font-size:clamp(18px,1.5vw,22px);font-weight:500}
 .mag{width:clamp(150px,14vw,210px);aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;text-align:center;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;transition:transform .25s ease-out}
-.cinfo{display:grid;gap:14px;max-width:36em}
-.cinfo p{margin:0 0 10px}
-.cl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;text-decoration:none;font:400 clamp(26px,3vw,44px)/1.1 "Anton",sans-serif;border-bottom:2px solid var(--ink);padding-bottom:10px;overflow-wrap:anywhere;transition:opacity .2s}
-.cl span{font:700 12px/1 "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase;min-width:5em}
-.cl:hover{opacity:.65}
-.cbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.vbtn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.cinfo{display:grid;gap:20px;flex:1 1 520px;max-width:620px}
+.cinfo p{margin:0}
+.cards{display:grid;gap:12px}
+.cc{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:var(--ink);color:var(--cream);text-decoration:none;transition:transform .25s,box-shadow .25s}
+.cc:hover{transform:translateY(-4px);box-shadow:0 10px 0 rgba(13,13,13,.18)}
+.cc .ic{flex:none;width:46px;height:46px;border-radius:14px;background:var(--yel);color:var(--ink);display:grid;place-items:center}
+.cc .ic svg{width:22px;height:22px}
+.cc .wa{width:22px;height:22px;background:var(--ink);-webkit-mask:url(https://cdn.jsdelivr.net/npm/simple-icons@13/icons/whatsapp.svg) center/contain no-repeat;mask:url(https://cdn.jsdelivr.net/npm/simple-icons@13/icons/whatsapp.svg) center/contain no-repeat}
+.cc .tx{display:grid;gap:2px;flex:1;min-width:0}
+.cc small{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.6}
+.cc b{font-size:clamp(15px,1.4vw,19px);font-weight:700;overflow-wrap:anywhere;line-height:1.3}
+@media(max-width:420px){.cc{padding:14px}.cc .ar{display:none}}
+.cc .ar{font-size:18px;opacity:.5;transition:opacity .2s}.cc:hover .ar{opacity:1}
 footer{background:var(--yel);border-top:2px solid var(--ink)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:22px;font-weight:700;font-size:14px}
 footer a{text-decoration:none}
@@ -238,10 +244,8 @@ footer a{text-decoration:none}
   <h2 class="big" data-r>Let's build<br><em>something</em> great</h2>
   <div class="row3">
     <div class="cinfo" data-r>
-      <p>Open to full-time roles, internships and freelance work on Laravel, PHP or Django projects.</p>
-      <a class="cl" href="mailto:santhoshsandy1505@gmail.com"><span>Email</span>santhoshsandy1505@gmail.com</a>
-      <a class="cl" href="tel:+919159250950"><span>Phone</span>+91 91592 50950</a>
-      <div class="cbtn"><a class="vbtn" href="mailto:santhoshsandy1505@gmail.com">Email me</a><a class="vbtn ghost" href="https://wa.me/919159250950">WhatsApp</a><a class="vbtn ghost" href="tel:+919159250950">Call</a></div>
+      <p>Open to full-time roles, internships and freelance work on Laravel, PHP or Django projects. Reach me directly:</p>
+      <div class="cards"><a class="cc" href="mailto:santhoshsandy1505@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-10 6L2 7"/></svg></span><span class="tx"><small>Email me</small><b>santhoshsandy1505@gmail.com</b></span><span class="ar" aria-hidden="true">↗</span></a><a class="cc" href="tel:+919159250950"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span class="tx"><small>Call me</small><b>+91 91592 50950</b></span><span class="ar" aria-hidden="true">↗</span></a><a class="cc" href="https://wa.me/919159250950"><span class="ic"><i class="wa"></i></span><span class="tx"><small>WhatsApp</small><b>Chat with me</b></span><span class="ar" aria-hidden="true">↗</span></a></div>
     </div>
     <a class="mag" id="mag" href="https://github.com/Dev-Santhosh-steven">GitHub ↗</a>
   </div>
