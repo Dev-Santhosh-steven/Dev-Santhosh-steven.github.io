@@ -223,6 +223,13 @@ nav.top a.l{text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.
 .contact .row3{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px 40px;margin-top:clamp(36px,5vw,64px)}
 .contact p{margin:0;max-width:26em;font-size:clamp(18px,1.5vw,22px);font-weight:500}
 .mag{width:clamp(150px,14vw,210px);aspect-ratio:1;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;text-align:center;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;transition:transform .25s ease-out}
+.cinfo{display:grid;gap:14px;max-width:36em}
+.cinfo p{margin:0 0 10px}
+.cl{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;text-decoration:none;font:400 clamp(26px,3vw,44px)/1.1 "Anton",sans-serif;border-bottom:2px solid var(--ink);padding-bottom:10px;overflow-wrap:anywhere;transition:opacity .2s}
+.cl span{font:700 12px/1 "Manrope",sans-serif;letter-spacing:.08em;text-transform:uppercase;min-width:5em}
+.cl:hover{opacity:.65}
+.cbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.vbtn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 footer{background:var(--yel);border-top:2px solid var(--ink)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:22px;font-weight:700;font-size:14px}
 footer a{text-decoration:none}
@@ -230,7 +237,12 @@ footer a{text-decoration:none}
 <section class="contact" id="contact"><div class="wrap">
   <h2 class="big" data-r>Let's build<br><em>something</em> great</h2>
   <div class="row3">
-    <p data-r>Open to full-time roles, internships and freelance work on Laravel, PHP or Django projects.</p>
+    <div class="cinfo" data-r>
+      <p>Open to full-time roles, internships and freelance work on Laravel, PHP or Django projects.</p>
+      <a class="cl" href="mailto:santhoshsandy1505@gmail.com"><span>Email</span>santhoshsandy1505@gmail.com</a>
+      <a class="cl" href="tel:+919159250950"><span>Phone</span>+91 91592 50950</a>
+      <div class="cbtn"><a class="vbtn" href="mailto:santhoshsandy1505@gmail.com">Email me</a><a class="vbtn ghost" href="https://wa.me/919159250950">WhatsApp</a><a class="vbtn ghost" href="tel:+919159250950">Call</a></div>
+    </div>
     <a class="mag" id="mag" href="https://github.com/Dev-Santhosh-steven">GitHub ↗</a>
   </div>
 </div></section>
